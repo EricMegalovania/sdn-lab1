@@ -1,0 +1,17 @@
+[project]
+name = "sdn-lab1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ericmegalovania", email = "1486853661@qq.com" }
+]
+requires-python = "==3.12"
+dependencies = []
+
+[project.scripts]
+sdn-lab1 = "sdn_lab1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
