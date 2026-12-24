@@ -2,7 +2,7 @@
 
 ```bash
 # 只能用 apt 装的
-sudo apt install mininet frr
+sudo apt install mininet frr traceroute
 # 很多其他包就是这俩的依赖, 因此剩下的懒得懒了
 
 # 可以用 brew 装的
